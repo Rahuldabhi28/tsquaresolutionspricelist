@@ -1,0 +1,6 @@
+{
+  "name": "DesignRate Studio - Graphic Design Pricelist & Motion Rate Card",
+  "description": "Interactive, animated graphic design pricelist and custom quote generator featuring real-time estimation, packages, and instant quotation export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
