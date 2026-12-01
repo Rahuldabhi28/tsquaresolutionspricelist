@@ -33,7 +33,7 @@ const GRAPHIC_DESIGN_ITEMS: PriceRow[] = [
   { id: '7', name: 'Business Card', price: '₹500', numericPrice: 500, note: 'Design' },
   { id: '8', name: 'Letterhead', price: '₹500', numericPrice: 500 },
   { id: '9', name: 'Cover Design', price: '₹500', numericPrice: 500 },
-  { id: '10', name: 'Flyer (Single Side)', price: '₹500', numericPrice: 500 },
+  { id: '10', name: 'Flyer/Brochure (Single Side)', price: '₹500', numericPrice: 500 },
   { id: '11', name: 'Menu Design (Per Page)', price: '₹500', numericPrice: 500 },
   { id: '12', name: 'Bill Book (Single Colour)', price: '₹500', numericPrice: 500 },
   { id: '13', name: 'Sticker Design', price: '₹800', numericPrice: 800 },
